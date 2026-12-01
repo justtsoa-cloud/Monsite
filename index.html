@@ -138,6 +138,9 @@
         .module-card h3 { font-size: 1.6rem; margin-bottom: 12px; font-weight: 700; }
         .feature-list { list-style: none; margin-top: 16px; }
         .feature-list li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .how-it-works { max-width: 720px; margin: 0 auto 36px; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 20px; padding: 22px 28px; }
+        .how-it-works p { margin: 0 0 8px; color: #334155; line-height: 1.5; }
+        .how-it-works-example { font-size: 0.92rem; color: #1A3C6E; font-weight: 600; margin-bottom: 0 !important; }
         .pricing-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
         .pricing-card { background: white; border-radius: 32px; padding: 32px 28px; flex: 1; min-width: 260px; border: 1px solid #e2e8f0; transition: all 0.3s; position: relative; }
         .pricing-card:hover { transform: translateY(-8px); box-shadow: 0 20px 30px -10px rgba(0,0,0,0.15); }
@@ -340,6 +343,13 @@
                 <div class="stat"><span class="stat-number" data-target="5">0</span><br>portails inclus</div>
                 <div class="stat"><span class="stat-number" data-target="8">0</span><br>formules</div>
             </div>
+            <noscript>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number">11</span><br>modules intégrés</div>
+                    <div class="stat"><span class="stat-number">5</span><br>portails inclus</div>
+                    <div class="stat"><span class="stat-number">8</span><br>formules</div>
+                </div>
+            </noscript>
             <div class="hero-choices">
                 <span class="choice-pill">💻 Hors ligne</span>
                 <span class="choice-pill">☁️ En ligne</span>
@@ -442,7 +452,27 @@
 <section class="section" id="tarifs">
     <div class="container">
         <h2 class="section-title fade-up">💰 Nos Offres</h2>
-        <div class="section-sub fade-up">Trois gammes, chacune avec ses formules. Choisissez la vôtre, puis comparez les types de paiement d'un coup d'œil.</div>
+        <div class="section-sub fade-up">Trois gammes, chacune avec ses formules. Choisissez votre gamme, puis comparez les formules de paiement sur la page du pack.</div>
+        <div class="how-it-works fade-up" id="how-it-works">
+            <p><strong>Comment ça marche :</strong> vous achetez le logiciel une fois (première année incluse). Ensuite, un renouvellement annuel réduit finance les mises à jour et le support.</p>
+            <p id="how-it-works-example" class="how-it-works-example">Exemple avec le Pack PRO : voir le Pack PRO pour le détail.</p>
+        </div>
+        <script>
+        (function () {
+            fetch('pro.html').then(function (r) { return r.text(); }).then(function (html) {
+                var doc = new DOMParser().parseFromString(html, 'text/html');
+                var panel = doc.querySelector('#panel-fb1');
+                if (!panel) return;
+                var priceMain = panel.querySelector('.price-main [data-ar]');
+                var priceYear = panel.querySelector('.price-year [data-ar]');
+                if (!priceMain || !priceYear) return;
+                var el = document.getElementById('how-it-works-example');
+                if (el) {
+                    el.textContent = 'Exemple avec le Pack PRO (le plus vendu) : ' + priceMain.getAttribute('data-ar') + ' à l\'achat (1ère année incluse), puis ' + priceYear.getAttribute('data-ar') + ' / an à partir de la 2e année.';
+                }
+            }).catch(function () { /* fallback texte déjà affiché si le fetch échoue (ex. ouverture en file://) */ });
+        })();
+        </script>
         <div class="gamme-grid">
             <a href="offres.html?gamme=plus" class="gamme-card fade-up" style="--accent:#1A3C6E;">
                 <span class="gc-icon"></span><span class="gc-glyph">🏫</span>
@@ -487,7 +517,7 @@
             <a href="https://web.facebook.com/profile.php?id=61590078991054" class="contact-btn facebook" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
             <a href="mailto:contact@suitemg.com" class="contact-btn email"><i class="fas fa-envelope"></i> Email</a>
         </div>
-        <p style="margin-top: 24px; font-size:0.85rem; opacity:0.8;">Réponse rapide. </p>
+        <p style="margin-top: 24px; font-size:0.85rem; opacity:0.8;">Réponse rapide. Un vrai humain vous répond — pas de chatbot.</p>
     </div>
 </section>
 
