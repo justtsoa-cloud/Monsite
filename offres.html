@@ -154,6 +154,9 @@
             .nav-links a { width: 100%; text-align: left; }
             .nav-links > a.btn-outline { text-align: center; }
         }
+        /* Le menu collant ne doit pas cacher les cartes à l'arrivée sur une gamme */
+        .panel { scroll-margin-top: 215px; }
+        @media (max-width: 1024px) { .panel { scroll-margin-top: 150px; } }
     </style>
 </head>
 <body>
