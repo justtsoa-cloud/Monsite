@@ -118,12 +118,12 @@
         .contact-btn.phone:hover { background: #1A3C6E; color: white; }
         .contact-btn.facebook:hover { background: #1877F2; color: white; }
         .contact-btn.email:hover { background: #27AE60; color: white; }
-        .hero { padding: 80px 0 60px; background: linear-gradient(135deg, #f0f4fa 0%, #e8edf5 50%, #ffffff 100%); background-size: 200% 200%; animation: gradientBG 10s ease infinite; }
+        .hero { padding: 48px 0 60px; background: linear-gradient(135deg, #f0f4fa 0%, #e8edf5 50%, #ffffff 100%); background-size: 200% 200%; animation: gradientBG 10s ease infinite; }
         .hero-grid { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
         .hero-content { flex: 1; }
         .hero-badge { background: rgba(26,60,110,0.1); backdrop-filter: blur(4px); color: #1A3C6E; display: inline-block; padding: 6px 14px; border-radius: 30px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; }
-        .hero-content h1 { font-size: 3.1rem; font-weight: 700; line-height: 1.2; background: linear-gradient(135deg, #1A3C6E, #27AE60); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 20px; }
-        #typed-text { font-size: 1.3rem; color: #1A3C6E; font-weight: 500; margin-bottom: 32px; min-height: 70px; }
+        .hero-title h1 { text-align: center; font-size: 2.1rem; font-weight: 700; line-height: 1.2; background: linear-gradient(135deg, #1A3C6E, #27AE60); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 34px; text-wrap: balance; }
+        #typed-text { font-size: 1.3rem; color: #1A3C6E; font-weight: 500; margin-bottom: 24px; min-height: 40px; }
         .hero-stats { display: flex; gap: 40px; margin-top: 40px; flex-wrap: wrap; }
         .stat { text-align: center; }
         .stat-number { font-size: 2.2rem; font-weight: 800; color: #1A3C6E; display: inline-block; }
@@ -199,7 +199,7 @@
         .demo-btn-wrapper { display: flex; justify-content: center; margin-top: 4px; width: 90%; }
 
         @media (max-width: 1140px) {
-            .hero-content h1 { font-size: 2rem; }
+            .hero-title h1 { font-size: 1.45rem; margin-bottom: 22px; }
             .section-title { font-size: 1.6rem; }
             .hero-grid { flex-direction: column; }
             .contact-buttons { flex-direction: column; align-items: center; }
@@ -332,10 +332,12 @@
     </div>
 </div>
 <section class="hero">
+    <div class="container hero-title">
+        <h1>Notes, bulletins et écolages de votre école, même sans Internet</h1>
+    </div>
     <div class="container hero-grid">
         <div class="hero-content">
             <div class="hero-badge">Hors ligne · Données chez vous · Un vrai humain vous répond</div>
-            <h1>Notes, bulletins et écolages de votre école, même sans Internet</h1>
             <div id="typed-text"></div>
             <div style="display: flex; gap: 16px; flex-wrap: wrap;">
                 <a href="#tarifs" class="btn-primary"><i class="fas fa-download"></i> Découvrir les packs</a>
