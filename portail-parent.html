@@ -150,13 +150,21 @@
             .nav-links a { width: 100%; text-align: left; }
             .nav-links > a.btn-outline { text-align: center; }
         }
+        .pack-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+        .pack-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px; border-radius: 40px; font-weight: 700; text-decoration: none; transition: 0.3s; }
+        .pack-cta a:hover { transform: translateY(-3px); }
+        .pack-cta .cta-wa { background: #157A3F; color: #ffffff; }
+        .pack-cta .cta-wa:hover { background: #0F5F30; }
+        .pack-cta .cta-demo { background: #ffffff; color: #1A3C6E; border: 2px solid #1A3C6E; }
+        .pack-cta .cta-demo:hover { background: #1A3C6E; color: #ffffff; }
+        @media (max-width: 560px) { .pack-cta a { width: 100%; padding: 14px 12px; } }
     </style>
 </head>
 <body>
 <div class="navbar">
     <div class="container nav-container">
         <div class="logo">
-            <img src="images/logo.png" alt="Suite École">
+            <img src="images/logo.webp" alt="Suite École">
             <span>Suite École</span>
         </div>
         <button class="menu-toggle" id="menuToggle">☰</button>
@@ -172,18 +180,18 @@
                             <a href="basique.html">📘 Pack BASIQUE</a>
                             <a href="pro.html">⭐ Pack PRO</a>
                             <a href="premium.html">💎 Pack PREMIUM</a>
-                            <a href="business.html">🏆 Pack BUSINESS</a>
                             <a href="pro-fr.html">🇫🇷 Pack PRO FR</a>
                             <a href="business-fr.html">🇫🇷 Pack BUSINESS FR</a>
                             <a href="gestion.html">🗂️ Pack GESTION</a>
                         </div>
                         <div class="mega-col">
-                            <span class="mega-label">Portails inclus</span>
-                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
+                            <span class="mega-label">4 portails offerts</span>
                             <a href="portail-direction.html">🏫 Portail Direction</a>
                             <a href="portail-enseignants.html">👩‍🏫 Portail Enseignants</a>
                             <a href="portail-cantine.html">🍽️ Portail Cantine</a>
                             <a href="portail-secretaire.html">💰 Portail Secrétaire</a>
+                            <span class="mega-label" style="margin-top:14px;">En option</span>
+                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
                         </div>
                         <div class="mega-col">
                             <span class="mega-label">PédaGO</span>
@@ -234,6 +242,9 @@
                 <div class="renewal-text">
                     Redevance annuelle incluant<br>
                     la nouvelle clé d'authentification
+                </div>
+                <div class="pack-cta">
+                    <a href="https://wa.me/261383014883?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Portail%20Parent%20de%20Suite%20%C3%89cole%20pour%20mon%20%C3%A9tablissement.%20Pouvez-vous%20me%20dire%20comment%20proc%C3%A9der%20%3F" class="cta-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Commander sur WhatsApp</a>
                 </div>
             </div>
             <div class="modules-list"><h3><i class="fas fa-cubes"></i> Fonctionnalités</h3><ul><li><i class="fas fa-check-circle"></i> Notes et moyennes de l'enfant en temps réel</li><li><i class="fas fa-check-circle"></i> Emploi du temps, absences et retards</li><li><i class="fas fa-check-circle"></i> <span><strong>Paiement poste par poste</strong> (écolage, cantine, activités…) avec suivi payé/impayé clair</span></li><li><i class="fas fa-check-circle"></i> <span><strong>Messagerie directe</strong> avec l'école, notifications de nouveaux messages</span></li><li><i class="fas fa-check-circle"></i> <span><strong>Réinitialisation autonome</strong> du mot de passe en cas d'oubli</span></li><li><i class="fas fa-check-circle"></i> Accessible depuis smartphone, tablette ou ordinateur</li></ul></div>

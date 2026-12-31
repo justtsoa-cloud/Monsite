@@ -159,13 +159,21 @@
             .nav-links a { width: 100%; text-align: left; }
             .nav-links > a.btn-outline { text-align: center; }
         }
+        .pack-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+        .pack-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px; border-radius: 40px; font-weight: 700; text-decoration: none; transition: 0.3s; }
+        .pack-cta a:hover { transform: translateY(-3px); }
+        .pack-cta .cta-wa { background: #157A3F; color: #ffffff; }
+        .pack-cta .cta-wa:hover { background: #0F5F30; }
+        .pack-cta .cta-demo { background: #ffffff; color: #1A3C6E; border: 2px solid #1A3C6E; }
+        .pack-cta .cta-demo:hover { background: #1A3C6E; color: #ffffff; }
+        @media (max-width: 560px) { .pack-cta a { width: 100%; padding: 14px 12px; } }
     </style>
 </head>
 <body>
 <div class="navbar">
     <div class="container nav-container">
         <div class="logo">
-            <img src="images/logo.png" alt="Suite École">
+            <img src="images/logo.webp" alt="Suite École">
             <span>Suite École</span>
         </div>
         <button class="menu-toggle" id="menuToggle">☰</button>
@@ -181,18 +189,18 @@
                             <a href="basique.html">📘 Pack BASIQUE</a>
                             <a href="pro.html">⭐ Pack PRO</a>
                             <a href="premium.html">💎 Pack PREMIUM</a>
-                            <a href="business.html">🏆 Pack BUSINESS</a>
                             <a href="pro-fr.html">🇫🇷 Pack PRO FR</a>
                             <a href="business-fr.html">🇫🇷 Pack BUSINESS FR</a>
                             <a href="gestion.html">🗂️ Pack GESTION</a>
                         </div>
                         <div class="mega-col">
-                            <span class="mega-label">Portails inclus</span>
-                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
+                            <span class="mega-label">4 portails offerts</span>
                             <a href="portail-direction.html">🏫 Portail Direction</a>
                             <a href="portail-enseignants.html">👩‍🏫 Portail Enseignants</a>
                             <a href="portail-cantine.html">🍽️ Portail Cantine</a>
                             <a href="portail-secretaire.html">💰 Portail Secrétaire</a>
+                            <span class="mega-label" style="margin-top:14px;">En option</span>
+                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
                         </div>
                         <div class="mega-col">
                             <span class="mega-label">PédaGO</span>
@@ -261,6 +269,9 @@
                 <div class="formula-panel eur-usd-hide" id="panel-fb3">
                     <div class="price-main">1 150 000 Ar</div>
                     <div class="renewal-text">Zéro souci jusqu'à l'échéance : couvre l'installation et les 3 années suivantes (4 ans d'utilisation), sans redevance à régler entre-temps.</div>
+                </div>
+                <div class="pack-cta">
+                    <a href="https://wa.me/261383014883?text=Bonjour%2C%20je%20souhaite%20commander%20P%C3%A9daGO%20PRO%20de%20Suite%20%C3%89cole%20pour%20mon%20%C3%A9tablissement.%20Pouvez-vous%20me%20dire%20comment%20proc%C3%A9der%20%3F" class="cta-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Commander sur WhatsApp</a>
                 </div>
             </div>
             <div class="modules-list"><h3><i class="fas fa-cubes"></i> Modules inclus (PédaGO BASIQUE +)</h3><ul><li><i class="fas fa-check-circle"></i> Gestion Base (classes, matières, professeurs, élèves, affectations)</li><li><i class="fas fa-check-circle"></i> Programme officiel & Suivi du programme</li><li><i class="fas fa-check-circle"></i> EDT (emploi du temps, vue EDT, calendrier scolaire)</li><li><i class="fas fa-star" style="color:#F39C12;"></i> <span><strong>Cahier de texte avec pièces jointes</strong> (PDF, images)</span></li><li><i class="fas fa-star" style="color:#F39C12;"></i> <span><strong>BulletinApp</strong> (notes, bulletins PDF, décisions de passage)</span></li><li><i class="fas fa-star" style="color:#F39C12;"></i> <span><strong>Certificats</strong> de scolarité et de travail</span></li></ul></div>

@@ -161,13 +161,21 @@
             .nav-links a { width: 100%; text-align: left; }
             .nav-links > a.btn-outline { text-align: center; }
         }
+        .pack-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+        .pack-cta a { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px; border-radius: 40px; font-weight: 700; text-decoration: none; transition: 0.3s; }
+        .pack-cta a:hover { transform: translateY(-3px); }
+        .pack-cta .cta-wa { background: #157A3F; color: #ffffff; }
+        .pack-cta .cta-wa:hover { background: #0F5F30; }
+        .pack-cta .cta-demo { background: #ffffff; color: #1A3C6E; border: 2px solid #1A3C6E; }
+        .pack-cta .cta-demo:hover { background: #1A3C6E; color: #ffffff; }
+        @media (max-width: 560px) { .pack-cta a { width: 100%; padding: 14px 12px; } }
     </style>
 </head>
 <body>
 <div class="navbar">
     <div class="container nav-container">
         <div class="logo">
-            <img src="images/logo.png" alt="Suite École">
+            <img src="images/logo.webp" alt="Suite École">
             <span>Suite École</span>
         </div>
         <button class="menu-toggle" id="menuToggle">☰</button>
@@ -183,18 +191,18 @@
                             <a href="basique.html">📘 Pack BASIQUE</a>
                             <a href="pro.html">⭐ Pack PRO</a>
                             <a href="premium.html">💎 Pack PREMIUM</a>
-                            <a href="business.html">🏆 Pack BUSINESS</a>
                             <a href="pro-fr.html">🇫🇷 Pack PRO FR</a>
                             <a href="business-fr.html">🇫🇷 Pack BUSINESS FR</a>
                             <a href="gestion.html">🗂️ Pack GESTION</a>
                         </div>
                         <div class="mega-col">
-                            <span class="mega-label">Portails inclus</span>
-                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
+                            <span class="mega-label">4 portails offerts</span>
                             <a href="portail-direction.html">🏫 Portail Direction</a>
                             <a href="portail-enseignants.html">👩‍🏫 Portail Enseignants</a>
                             <a href="portail-cantine.html">🍽️ Portail Cantine</a>
                             <a href="portail-secretaire.html">💰 Portail Secrétaire</a>
+                            <span class="mega-label" style="margin-top:14px;">En option</span>
+                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
                         </div>
                         <div class="mega-col">
                             <span class="mega-label">PédaGO</span>
@@ -264,13 +272,17 @@
                     <div class="price-main">1 350 000 Ar</div>
                     <div class="renewal-text">Zéro souci jusqu'à l'échéance : couvre l'installation et les 3 années suivantes (4 ans d'utilisation), sans redevance à régler entre-temps.</div>
                 </div>
+                <div class="pack-cta">
+                    <a href="https://wa.me/261383014883?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Pack%20PREMIUM%20de%20Suite%20%C3%89cole%20pour%20mon%20%C3%A9tablissement.%20Pouvez-vous%20me%20dire%20comment%20proc%C3%A9der%20%3F" class="cta-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Commander sur WhatsApp</a>
+                    <a href="https://telechargements.suitemg.com" class="cta-demo" target="_blank" rel="noopener"><i class="fas fa-download"></i> Essayer 20 jours gratuitement</a>
+                </div>
             </div>
             <div class="modules-list"><h3><i class="fas fa-cubes"></i> Modules inclus (Pack PRO +)</h3><ul><li><i class="fas fa-check-circle"></i> Gestion Base (classes, élèves, matières, professeurs, affectations)</li><li><i class="fas fa-check-circle"></i> BulletinApp (notes, bulletins PDF, décisions, serveur Android)</li><li><i class="fas fa-check-circle"></i> EDT (emploi du temps, gestion des heures profs)</li><li><i class="fas fa-check-circle"></i> Vue globale par élève</li><li><i class="fas fa-check-circle"></i> ComptaÉcole (encaissements, dépenses, reçus PDF, suivi mensuel)</li><li><i class="fas fa-star" style="color:#8E44AD;"></i> <span><strong>Gestion de Paie</strong> (bulletins de paie complets, CNAPS, IRSA, primes, retenues)</span></li></ul></div>
             <div class="included-list"><h3><i class="fas fa-gem"></i> Ce qui est inclus</h3><ul><li><i class="fas fa-check-circle"></i> Installation sur votre poste</li><li><i class="fas fa-check-circle"></i> Activation de la licence</li><li><i class="fas fa-check-circle"></i> Prise en main complète + formation adaptée pour vous et votre équipe</li><li><i class="fas fa-check-circle"></i> Support WhatsApp, téléphone, email ou Facebook</li></ul></div>
         </div>
         <div class="pack-image"><img src="images/Capturepremium.png?v=20261229" alt="Aperçu Pack PREMIUM"><p style="margin-top:12px; font-size:0.8rem; color:#64748b;">Aperçu</p></div>
     </div>
-    <div class="pack-switch"><a href="pro.html">⭐ Voir le pack PRO</a><a href="business.html">🏆 Voir le pack BUSINESS</a></div>
+    <div class="pack-switch"><a href="pro.html">⭐ Voir le pack PRO</a><a href="gestion.html">🗂️ Voir le pack GESTION</a></div>
     <div class="pack-detail">
         <h2>Pour qui est fait le Pack PREMIUM ?</h2>
         <p>Le Pack PREMIUM reprend l'intégralité du <a href="pro.html">Pack PRO</a> (élèves, bulletins, emploi du temps, comptabilité) et y ajoute la gestion de la paie du personnel. C'est le pack complet pour les établissements qui veulent piloter la pédagogie, les finances et les salaires dans un seul logiciel, sans outil tiers.</p>
@@ -308,8 +320,8 @@
             <p>Windows 10/11 ou Linux, 4 Go de RAM et 500 Mo d'espace disque suffisent.</p>
         </details>
         <details class="pack-faq-item">
-            <summary>Quelle est la différence avec le Pack PRO et le Pack BUSINESS ?</summary>
-            <p>Le Pack PREMIUM ajoute la gestion de la paie au <a href="pro.html">Pack PRO</a>. Le <a href="business.html">Pack BUSINESS</a> reprend le Pack PREMIUM et y ajoute un module Cantine dédié.</p>
+            <summary>Quelle est la différence avec le Pack PRO et le Pack GESTION ?</summary>
+            <p>Le Pack PREMIUM ajoute la gestion de la paie au <a href="pro.html">Pack PRO</a>. Le <a href="gestion.html">Pack GESTION</a> garde la comptabilité et la paie, sans les notes ni l'emploi du temps.</p>
         </details>
     </div>
 </section>

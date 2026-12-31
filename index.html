@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Suite École – Logiciel de gestion scolaire</title>
-    <meta name="description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 4 formules, portails Direction/Parents/Enseignants inclus.">
+    <meta name="description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 8 formules, 4 portails offerts + Portail Parent en option.">
     <link rel="canonical" href="https://ecole.suitemg.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Suite École">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:title" content="Suite École – Logiciel de gestion scolaire">
-    <meta property="og:description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 4 formules, portails Direction/Parents/Enseignants inclus.">
+    <meta property="og:description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 8 formules, 4 portails offerts + Portail Parent en option.">
     <meta property="og:url" content="https://ecole.suitemg.com/">
     <meta property="og:image" content="https://ecole.suitemg.com/images/logo.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Suite École – Logiciel de gestion scolaire">
-    <meta name="twitter:description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 4 formules, portails Direction/Parents/Enseignants inclus.">
+    <meta name="twitter:description" content="Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 8 formules, 4 portails offerts + Portail Parent en option.">
     <meta name="twitter:image" content="https://ecole.suitemg.com/images/logo.png">
     <script type="application/ld+json">
     {
@@ -25,7 +25,7 @@
       "alternateName": "Suite École Madagascar",
       "url": "https://ecole.suitemg.com/",
       "image": "https://ecole.suitemg.com/images/logo.png",
-      "description": "Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 4 formules, portails Direction/Parents/Enseignants inclus.",
+      "description": "Suite École, logiciel de gestion scolaire 100% hors ligne pour Madagascar : élèves, notes, bulletins, comptabilité et emploi du temps. 8 formules, 4 portails offerts + Portail Parent en option.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Windows, Linux",
       "offers": {
@@ -59,6 +59,8 @@
         .gamme-grid .fade-up:nth-child(1) { transform: translateX(-54px); }
         .gamme-grid .fade-up:nth-child(2) { transform: translateY(44px) scale(0.94); transition-delay: 0.1s; }
         .gamme-grid .fade-up:nth-child(3) { transform: translateX(54px); transition-delay: 0.2s; }
+        /* Sous 1400px : pas de glissement latéral, il faisait déborder la page */
+        @media (max-width: 1400px) { .gamme-grid .fade-up:nth-child(1), .gamme-grid .fade-up:nth-child(3) { transform: translateY(44px); } }
         .gamme-grid .fade-up.visible { transform: translateY(0) translateX(0) scale(1); }
         .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 2; }
         .particles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: hidden; }
@@ -119,7 +121,7 @@
         .hero-grid { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
         .hero-content { flex: 1; }
         .hero-badge { background: rgba(26,60,110,0.1); backdrop-filter: blur(4px); color: #1A3C6E; display: inline-block; padding: 6px 14px; border-radius: 30px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; }
-        .hero-content h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.2; background: linear-gradient(135deg, #1A3C6E, #27AE60); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 20px; }
+        .hero-content h1 { font-size: 2.9rem; font-weight: 800; line-height: 1.2; background: linear-gradient(135deg, #1A3C6E, #27AE60); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 20px; }
         #typed-text { font-size: 1.3rem; color: #1A3C6E; font-weight: 500; margin-bottom: 32px; min-height: 70px; }
         .hero-stats { display: flex; gap: 40px; margin-top: 40px; flex-wrap: wrap; }
         .stat { text-align: center; }
@@ -127,7 +129,7 @@
         .hero-choices { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
         .choice-pill { background: rgba(26,60,110,0.07); border: 1px solid rgba(26,60,110,0.15); color: #1A3C6E; padding: 6px 13px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
         .hero-image { flex: 1; background: rgba(255,255,255,0.5); backdrop-filter: blur(8px); border-radius: 32px; padding: 24px; text-align: center; box-shadow: 0 25px 40px -12px rgba(0,0,0,0.15); animation: float 4s ease-in-out infinite; }
-        .hero-image img { max-width: 100%; border-radius: 20px; }
+        .hero-image img { max-width: 100%; height: auto; border-radius: 20px; }
         .section { padding: 80px 0; }
         .section-title { text-align: center; font-size: 2.5rem; font-weight: 800; margin-bottom: 16px; background: linear-gradient(135deg, #1A3C6E, #27AE60); -webkit-background-clip: text; background-clip: text; color: transparent; }
         .section-sub { text-align: center; color: #475569; max-width: 700px; margin: 0 auto 48px auto; font-size: 1.1rem; }
@@ -264,14 +266,14 @@
 </head>
 <body>
 <div id="splash" role="presentation" aria-hidden="true">
-    <img id="splash-logo" src="images/logo.png" alt="">
+    <img id="splash-logo" src="images/logo.webp" alt="">
     <div id="splash-label">Ntsoa Apps</div>
 </div>
 <div class="particles" id="particles"></div>
 <div class="navbar">
     <div class="container nav-container">
         <div class="logo">
-            <img src="images/logo.png" alt="Suite École" onerror="this.style.display='none'">
+            <img src="images/logo.webp" alt="Suite École" onerror="this.style.display='none'">
             <span>Suite École</span>
         </div>
         <button class="menu-toggle" id="menuToggle">☰</button>
@@ -287,18 +289,18 @@
                             <a href="basique.html">📘 Pack BASIQUE</a>
                             <a href="pro.html">⭐ Pack PRO</a>
                             <a href="premium.html">💎 Pack PREMIUM</a>
-                            <a href="business.html">🏆 Pack BUSINESS</a>
                             <a href="pro-fr.html">🇫🇷 Pack PRO FR</a>
                             <a href="business-fr.html">🇫🇷 Pack BUSINESS FR</a>
                             <a href="gestion.html">🗂️ Pack GESTION</a>
                         </div>
                         <div class="mega-col">
-                            <span class="mega-label">Portails inclus</span>
-                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
+                            <span class="mega-label">4 portails offerts</span>
                             <a href="portail-direction.html">🏫 Portail Direction</a>
                             <a href="portail-enseignants.html">👩‍🏫 Portail Enseignants</a>
                             <a href="portail-cantine.html">🍽️ Portail Cantine</a>
                             <a href="portail-secretaire.html">💰 Portail Secrétaire</a>
+                            <span class="mega-label" style="margin-top:14px;">En option</span>
+                            <a href="portail-parent.html">👨‍👩‍👧 Portail Parent</a>
                         </div>
                         <div class="mega-col">
                             <span class="mega-label">PédaGO</span>
@@ -332,7 +334,7 @@
     <div class="container hero-grid">
         <div class="hero-content">
             <div class="hero-badge">🇲🇬 100% malgache · Hors ligne · Données chez vous</div>
-            <h1>Logiciel complet<br>pour les écoles</h1>
+            <h1>Notes, bulletins et écolages de votre école, même sans Internet</h1>
             <div id="typed-text"></div>
             <div style="display: flex; gap: 16px; flex-wrap: wrap;">
                 <a href="#tarifs" class="btn-primary"><i class="fas fa-download"></i> Découvrir les packs</a>
@@ -340,13 +342,13 @@
             </div>
             <div class="hero-stats">
                 <div class="stat"><span class="stat-number" data-target="11">0</span><br>modules intégrés</div>
-                <div class="stat"><span class="stat-number" data-target="5">0</span><br>portails inclus</div>
+                <div class="stat"><span class="stat-number" data-target="4">0</span><br>portails offerts</div>
                 <div class="stat"><span class="stat-number" data-target="8">0</span><br>formules</div>
             </div>
             <noscript>
                 <div class="hero-stats">
                     <div class="stat"><span class="stat-number">11</span><br>modules intégrés</div>
-                    <div class="stat"><span class="stat-number">5</span><br>portails inclus</div>
+                    <div class="stat"><span class="stat-number">4</span><br>portails offerts</div>
                     <div class="stat"><span class="stat-number">8</span><br>formules</div>
                 </div>
             </noscript>
@@ -355,10 +357,11 @@
                 <span class="choice-pill">☁️ En ligne</span>
                 <span class="choice-pill">📝 Notes classiques</span>
                 <span class="choice-pill">🇫🇷 LSU / Compétences</span>
+                <span class="choice-pill">👨‍👩‍👧 Portail Parent en option</span>
             </div>
         </div>
         <div class="hero-image">
-            <img src="images/Suite.png" alt="Suite École aperçu" onerror="this.src='https://placehold.co/400x300?text=Suite+Ecole'">
+            <img src="images/Suite.webp" width="1366" height="768" alt="Suite École aperçu" onerror="this.src='https://placehold.co/400x300?text=Suite+Ecole'">
         </div>
     </div>
 </section>
@@ -418,7 +421,7 @@
                 if (!priceMain || !priceYear) return;
                 var el = document.getElementById('how-it-works-example');
                 if (el) {
-                    el.textContent = 'Exemple avec le Pack PRO (le plus vendu) : ' + priceMain.getAttribute('data-ar') + ' à l\'achat (1ère année incluse), puis ' + priceYear.getAttribute('data-ar') + ' / an à partir de la 2e année.';
+                    el.textContent = 'Exemple avec le Pack PRO : ' + priceMain.getAttribute('data-ar') + ' à l\'achat (1ère année incluse), puis ' + priceYear.getAttribute('data-ar') + ' / an à partir de la 2e année.';
                 }
             }).catch(function () { /* fallback texte déjà affiché si le fetch échoue (ex. ouverture en file://) */ });
         })();
