@@ -168,6 +168,33 @@
         .pack-cta .cta-demo { background: #ffffff; color: #1A3C6E; border: 2px solid #1A3C6E; }
         .pack-cta .cta-demo:hover { background: #1A3C6E; color: #ffffff; }
         @media (max-width: 560px) { .pack-cta a { width: 100%; padding: 14px 12px; } }
+        /* ===== AJUSTEMENTS TÉLÉPHONE ===== */
+        #contact, #faq-redevance { scroll-margin-top: 150px; }
+        @media (max-width: 1024px) {
+            #contact, #faq-redevance { scroll-margin-top: 100px; }
+            .logo img { width: 40px; height: 40px; }
+            .nav-links.show { flex-wrap: nowrap; justify-content: flex-start; max-height: calc(100vh - 160px); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+            .nav-links.show > * { flex-shrink: 0; }
+            .footer a { display: inline-block; padding: 8px 0; }
+        }
+        @supports (height: 100dvh) {
+            @media (max-width: 1024px) { .nav-links.show { max-height: calc(100dvh - 110px); } }
+        }
+        @media (max-width: 360px) {
+            .pack-content { flex-wrap: nowrap; align-items: stretch; }
+            .pack-text, .pack-image { min-width: 0; max-width: 100%; }
+            .modules-list, .included-list { padding-left: 18px; padding-right: 18px; }
+            .price-card { padding-left: 16px; padding-right: 16px; }
+        }
+        /* Anciens Android (avant 2020) : pas d'espace automatique entre icône et texte */
+        @supports not (aspect-ratio: 1 / 1) {
+            .btn-primary i, .btn-secondary i, .contact-btn i, .pack-cta i, .modules-list i, .included-list i, .pack-detail i { margin-right: 8px; }
+            .logo img, .curr-select-label { margin-right: 10px; }
+            .btn-primary, .btn-secondary, .contact-btn, .choice-pill, .pack-cta a, .formula-tabs label, .pack-switch a { margin: 5px; }
+            .nav-links.show > * { margin-bottom: 12px; }
+            .crumbs .sep { margin: 0 8px; }
+            .curr-chev { margin-left: 6px; }
+        }
     </style>
 </head>
 <body>
